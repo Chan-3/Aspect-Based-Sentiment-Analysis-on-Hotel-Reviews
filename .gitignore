@@ -1,0 +1,81 @@
+# ----------------------------
+# Python / ML Project Ignore File
+# ----------------------------
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# Jupyter cache and checkpoints
+.ipynb_checkpoints/
+.notebooks_cache/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.dll
+
+# Logs and temp files
+*.log
+*.tmp
+*.bak
+
+# Mac and Windows system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Raw or large datasets (keep only processed CSVs)
+data/raw/
+data/backup/
+*.zip
+*.rar
+*.tar
+*.7z
+
+# Trained models (keep only selected ones manually)
+models/*.pkl
+models_svc/*.pkl
+!models/final_model_clean.pkl
+!models_svc/final_model_linearSVC.pkl
+
+# Outputs and generated files (keep only visual summaries)
+outputs/*.csv
+outputs/*.txt
+outputs/*.json
+outputs/logs/
+outputs/temp/
+outputs/experiment_results/*.csv
+outputs/confusion_matrices/*.npy
+!outputs/experiment_results/experiment_comparison_grouped.png
+!outputs/experiment_results/per_aspect_line_comparison.png
+!outputs/confusion_matrices/confusion_matrix_clean.png
+
+# IDE or editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Reports and presentation (keep only final)
+writeup/*.docx
+slides/*.pptx
+slides/*.pdf
+!writeup/report.pdf
+!slides/demo.pptx
+!slides/poster.pdf
+
+# Secrets or environment configs
+*.env
+.env.*
+token.json
+credentials.json
+
+# ----------------------------
+# End of .gitignore
+# ----------------------------
